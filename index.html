@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Recon Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 Art Reconnaissance Tool</h1>
+            <p>Ethically discover public art-related information</p>
+        </header>
+        
+        <main>
+            <section class="input-section">
+                <div class="input-group">
+                    <label for="targets">Enter name(s) or email(s) (one per line):</label>
+                    <textarea id="targets" placeholder="johnsmith@example.com&#10;jane.doe@artgallery.com&#10;Michael Angelo"></textarea>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>Google Search Filters</h3>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" id="artistProfiles" checked> Artist Portfolios</label>
+                        <label><input type="checkbox" id="artworks" checked> Artworks</label>
+                        <label><input type="checkbox" id="exhibitions" checked> Exhibitions</label>
+                        <label><input type="checkbox" id="socialMedia" checked> Social Media</label>
+                        <label><input type="checkbox" id="marketData" checked> Market Data</label>
+                    </div>
+                </div>
+                
+                <div class="filter-section">
+                    <h3>Advanced Options</h3>
+                    <div class="select-group">
+                        <label for="resultType">Result Type:</label>
+                        <select id="resultType">
+                            <option value="all">All Results</option>
+                            <option value="art">Art-Focused Sites</option>
+                            <option value="news">News Articles</option>
+                            <option value="profiles">Professional Profiles</option>
+                        </select>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" id="openInNewTab" checked> Open results in new tab</label>
+                        <label><input type="checkbox" id="sendToTelegram"> Send results to Telegram (manual)</label>
+                    </div>
+                </div>
+                
+                <button id="searchBtn" class="primary-btn">Generate Google Searches</button>
+                <button id="exportBtn" class="secondary-btn">Export Results</button>
+            </section>
+            
+            <section class="results-section">
+                <div id="instructions" class="instructions">
+                    <h3>How to Use This Tool:</h3>
+                    <ol>
+                        <li>Enter names or emails above</li>
+                        <li>Select desired filters</li>
+                        <li>Click "Generate Google Searches"</li>
+                        <li>Review generated search links</li>
+                        <li>Click each link to view results</li>
+                    </ol>
+                </div>
+                
+                <div id="resultsContainer" class="results-container">
+                    <!-- Results will appear here -->
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Art Recon Tool v1.0 | Works entirely in browser | No server required</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
